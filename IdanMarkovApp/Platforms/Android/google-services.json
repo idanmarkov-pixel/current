@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748014306220",
+    "project_id": "hobbyt-d85cd",
+    "storage_bucket": "hobbyt-d85cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748014306220:android:68a3e1126d09838bc67009",
+        "android_client_info": {
+          "package_name": "com.companyname.idanmarkovapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvMm49VD7H6FvdrVmRM17GYLHlZfThgrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

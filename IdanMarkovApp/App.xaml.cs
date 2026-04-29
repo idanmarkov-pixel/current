@@ -1,0 +1,22 @@
+﻿using IdanMarkovApp.Model;
+using IdanMarkovApp.Views;
+
+namespace IdanMarkovApp
+{
+    public partial class App : Application
+    {
+        private Page _page;
+		public AppUser? CurrentUser { get; set; } = null;
+        
+		public App(SignInView view)
+        {
+            InitializeComponent();
+            _page = view;
+		}
+
+        protected override Window CreateWindow(IActivationState? activationState)
+        {
+			return new Window(new NavigationPage(_page));
+		}
+	}
+}
